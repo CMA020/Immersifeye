@@ -25,3 +25,13 @@ python pipeline.py --json camera_path_o.json --splat /path/to/model.ply --overri
 ```
 
 Replace `pipeline.py` with the filename of your entry-point script.
+
+## Example video
+
+[Watch or download the example video](docs/media/frame2_2.mp4), copied from `/home/cma/splat_vids/frame2_2.mp4`.
+
+## Final rendered result
+
+![Final rendered result](docs/media/final__face1_og.jpg)
+
+Source: `/home/cma/immersifeye_tests/2_2/final__face1_og.jpg`.
